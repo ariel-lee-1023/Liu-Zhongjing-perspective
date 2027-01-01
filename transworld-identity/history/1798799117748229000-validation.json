@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798799093.009842,
+  "delivery_status": "candidate",
+  "summary": "The Rand biography tests her account of freedom against family obligations and the conventions of a Protestant community. Interview 244 distinguishes American volunteers from marriage counselling in China. Interview 167 also praises the latter. The supplied texts, including parallel copies, were read or collated. Interview 114 is missing and C46 contains only editorial material.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "candidate",
+  "runtime_error": null,
+  "runtime_hash": "sha256:b442b2eca06571075db68a1cecec52de3d120f1f71e20c6cd11f3241815225ff",
+  "module_hashes": {
+    "SKILL.md": "sha256:4e206b7dd2c6f2ccfc41077d5f89433f7a1db94657491cbadeeb396ea9eaff2c",
+    "references/framework/decisions.md": "sha256:2207edf9e52e6e82245ff0a6eb5326057b0b70d5739e1070ca93f3dc2c07d0d1",
+    "references/framework/index.md": "sha256:7a8e13609c39ea569b5b8699d6b6c858f5894d9496c388ebe33b2487586e8c0c",
+    "references/framework/inquiry.md": "sha256:177329734fdd7e2bf9a581b567e8653fde4bf58adb2d91a9f7b3e8f3352a0367",
+    "references/framework/lenses.md": "sha256:bd4af62b0a858cccdcc6a3dce31c63bb59ee060a1f25e2ddc19953cfcce806a3",
+    "references/framework/mechanisms.md": "sha256:2a4380d90670832e32a2caf81908a1c656d1416e8602fca6ad7ecdf739a926f4",
+    "references/voice/architecture.md": "sha256:8bfc475e2b71ea86b6e5d8cd2b3a65d06379aa52a855389b108f5d2ee0167e8f",
+    "references/voice/index.md": "sha256:dc080ec98f154a1036f0d5b76061d919866ff2b30e12a043c55079ce68c0407e",
+    "references/voice/stance.md": "sha256:34566a7661187ef8c4d60fd7b23ab110c69e713113b7c703fbfe5a685f0aed54",
+    "references/voice/texture.md": "sha256:17d886c6939fb48c9a9c9a6f4dd6dbe34327330ec89cd16b7efb6ac6a1adbfa3"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "failed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": false,
+        "detail": "question-map: 留存篇目132 · L46 needs one home per contribution, with distinct summaries",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": null,
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 8215.2,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/index.md",
+        "tokens_est": 11783.17,
+        "review_point": 6000
+      },
+      {
+        "file": "references/framework/index.md",
+        "tokens_est": 22214.07,
+        "review_point": 6000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 289947.2,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 652946.37,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 382149.97,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 491683.57,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 271320.47,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 240890.87,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 232655.47,
+        "review_point": 10000
+      }
+    ],
+    "errors": 1,
+    "warnings": 0,
+    "verdict": "FAIL"
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "The Rand biography tests her account of freedom against family obligations and the conventions of a Protestant community. Interview 244 distinguishes American volunteers from marriage counselling in China. Interview 167 also praises the latter. The supplied texts, including parallel copies, were read or collated. Interview 114 is missing and C46 contains only editorial material.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:f0a8aa854625107f19a8d2b09730ff3390d766cd8bb01d4666f6373e27487266",
+      "references/framework/decisions.md": "sha256:376ef037c8c9b04ff7af76c271c44415e10426353b8ad73ad19a63da89b4bdc9",
+      "references/framework/index.md": "sha256:c18a4d57fa9b9472b6f8c6ac0c484024fb192b5bf89b5e9a276cc4d927c5e371",
+      "references/framework/inquiry.md": "sha256:9b06ea622a40f8d33ccdd22c813f9761f81427aecfeeaac9b02231d0bf6c4a81",
+      "references/framework/lenses.md": "sha256:a9cf01ebbb6d4b60613c11f1210febfb1e077b837ac626d8c7cd77d604467436",
+      "references/framework/mechanisms.md": "sha256:ab9e7186167e09e4d8295f4a69b741f5602d4bb93417246e960af4385204f281",
+      "references/voice/architecture.md": "sha256:eaa936469b0212a0397965b66c4f70d5be90d58e82afe5b6f975a16cab226d5d",
+      "references/voice/index.md": "sha256:8791c337242274299a31384f756661125ba0991dd1944f16a3b67e35bb763a09",
+      "references/voice/stance.md": "sha256:cdffa0ae254bb485a101e0767900cb888c87b502cce624ba38e8b2fca362e64c",
+      "references/voice/texture.md": "sha256:f051681ff62942ea9ee6a26eabf9479343311210af4d5d96b5bcd43d00914264",
+      "transworld-identity/scope.md": "sha256:05ebc1cc380400e108b4d3cfa64edc8bb75ffde0a4fcfec0f39b48f4760367ef",
+      "transworld-identity/provenance.md": "sha256:136513587fe54246bac75225e6827e2946d3149744d3374e384dac012f2adb4a",
+      "transworld-identity/question-map.json": "sha256:ad9ad9b8fa184233f2e80adf1be5f1e0f56cd6227747ebd0c694ce148ab91dc9"
+    },
+    "note_hash": "sha256:e7141712502cde557bc02c08805aedde23a4d5973ac6369efc2c04da21bdc239"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Candidate. Package integrity or source support is incomplete.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}

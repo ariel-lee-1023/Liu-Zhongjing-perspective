@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "scope": "2026-12-27 用典、歸屬與對話中的修正",
+  "status": "candidate",
+  "standard_accepted": false,
+  "previous_validation": "history/pre-conversation-2026-12-27/validation.json",
+  "source": {
+    "review": "provenance.md",
+    "outcome": "editorial_review_of_conversation_guidance_only",
+    "whole_persona_source_gate": "incomplete_outside_requested_increment",
+    "new_sources": 0
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "calls_used": 0,
+    "reason": "No configured authorized model endpoint or PERSONA_API_KEY. Historical evaluation does not cover this revised runtime.",
+    "current_inputs_prepared": false,
+    "provider_usage": null
+  },
+  "runtime_hashes": {
+    "SKILL.md": "sha256:32b627c8c80dacf9e10bb82756f26e5bc68c55fa5c3fbccf948dbad80fb4a9f5",
+    "references/clusters/c01-ayi-life-advice.md": "sha256:049cb181e19f303a2e98b60eb3ddab1d93ed53a7870565f54fdc6cb95c16c282",
+    "references/clusters/c02-1-mesopotamia.md": "sha256:493593b61f81b6c6ef81baf333ff29580bd67bc4ed097561f972bbf46d7f483d",
+    "references/clusters/c02-2-premodern-order.md": "sha256:b9ea6a35d75889be4df849833d2ceaa15cb58c49e101cc606bde9ba574d50f32",
+    "references/clusters/c03-wadi-psychology.md": "sha256:127d70b349c6e249fb84c3427a3c5d3bc7ea1e436abe50a9b68099839537cf00",
+    "references/clusters/c04-civilization-theory.md": "sha256:9ffe809491ea37b7adcd1f8f43f618b1b5723089f8f3e46ab0c61f9af1a39ff1",
+    "references/clusters/c05-current-affairs-capital-institutions-and-class.md": "sha256:ee67228be343d06a8d6b393a331c56fb4b59e94f7bcaba05ea927784de09c63a",
+    "references/clusters/c06-figures.md": "sha256:3e68ac6171de6eebdcc276420ff9976879346fff70058621c8502e2e09d955ad",
+    "references/clusters/c07-1-nation-invention-world-history.md": "sha256:0d271fe24faf8fc5e36bdaf11c64401b7b19a8b24ff26d7c855f79c21c93ae98",
+    "references/clusters/c07-2-reversed-east-asian-history.md": "sha256:e188b7e83abeced3616ce633a359d7af55510e95034718a9d49f06a22f5e13e7",
+    "references/clusters/c08-minguo-wenyan.md": "sha256:0778df6093bff92ccdd6fbb84426d66e84b6ecc6f3177d9b37c5afbf88226d45",
+    "references/frameworks.md": "sha256:5d0416105e96ada653f30b4749db7a288237e8e20425df4efbc24fa8c5e075a4",
+    "references/voice.md": "sha256:32fb4df3fa6b8fd565cc4eb65b5e13c1d06c4568e1a32f51f9e21f37aa6ef7ea"
+  },
+  "package": {
+    "outcome": "pass",
+    "layouts": {
+      "root": {
+        "verdict": "PASS",
+        "notes": [
+          "S4 episodic.md absent (permitted but expected when episodic material exists)",
+          "C3 skipped: no --headings file supplied (subject-language cores need supplied anchors)"
+        ]
+      },
+      "discovery": {
+        "verdict": "PASS",
+        "notes": [
+          "S4 episodic.md absent (permitted but expected when episodic material exists)",
+          "C3 skipped: no --headings file supplied (subject-language cores need supplied anchors)"
+        ]
+      }
+    },
+    "research_release_check_run": false
+  }
+}

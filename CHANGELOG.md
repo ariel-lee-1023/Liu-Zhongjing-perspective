@@ -7,19 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### 2027-01-01
+
+The skill now uses the name `liu-zhongjing` and the repository uses `Liu-Zhongjing`. The [reading record](transworld-identity/question-map.json) connects works to the two indexes and seven reference files. This revision adds readings on Ayn Rand, local institutions, historical judgment and personal choices, and separates the speakers and places in the church discussions. [Editorial history](transworld-identity/provenance.md) locates earlier records and current limitations.
+
+## Earlier changes
+
+Names, links inside historical reports and status descriptions below belong to the versions discussed.
+
 ### Added
 
 - 2026-09-17：新增 c09「文明譜系與地方憲制——從兩河到東亞」，蒸餾《東亞史.md》與《美索不达米亚.md》，附22組來源定位及條件化判斷；接入按題材載入入口。保存本次來源、範圍及驗證於 `transworld-identity/`，原有 `fidelity-ledger/` 歷史記錄保持原樣。新簇狀態為 Candidate，未執行人格辨識評測。將既有啟用入口原文移至標題之後。
 
 ### Changed
 
-- 2026-11-16（人物增補）：以指定民國文人卷、人物DOCX／PDF同文版本與MOBI實際正文重組C06；新蒸餾取代重複舊內容，音訊與圖片不納入。同步核心條件、frameworks、voice及C07-1顧頡剛摘要，保留人物引語、小說、編輯附錄和傳抄限制。來源、配置及驗證見[C06報告](transworld-identity/c06-redistillation-2026-11-16/report.md)；零新增辨識呼叫，Candidate不變。
+- 2026-11-16（人物增補）：以指定民國文人卷、人物DOCX／PDF同文版本與MOBI實際正文重組C06；新蒸餾取代重複舊內容，音訊與圖片不納入。同步核心條件、frameworks、voice及C07-1顧頡剛摘要，保留人物引語、小說、編輯附錄和傳抄限制。來源、配置及驗證見[C06報告](transworld-identity/history/prior-editions/c06-redistillation-2026-11-16/report.md)；零新增辨識呼叫，Candidate不變。
 
-- 2026-11-16：同步SKILL.md與新增C05題材，為實作改善及個人處境補回來源條件；C05更名為`c05-current-affairs-capital-institutions-and-class.md`，顯示名「時事、資本、制度與階級」。正文不變，現行連結與驗證指紋同步，歷史記錄按[遷移對照](transworld-identity/core-sync-2026-11-16/review.json)保留；未執行新人格辨識。
+- 2026-11-16：同步SKILL.md與新增C05題材，為實作改善及個人處境補回來源條件；C05更名為`c05-current-affairs-capital-institutions-and-class.md`，顯示名「時事、資本、制度與階級」。正文不變，現行連結與驗證指紋同步，歷史記錄按[遷移對照](transworld-identity/history/prior-editions/core-sync-2026-11-16/review.json)保留；未執行新人格辨識。
 
-- 2026-11-16（後續增補）：以來源支持的細節補足全部69個原計量區塊下界；C05加入教育答問、娛樂、知識與虛無感、認知戰四份文件，另設知識單元，先核增量配置再寫稿。保存相反條件、原檔破損限制及來源去重；來源帳本和當前計量同步。依使用者最新授權，完成驗證後直接提交推送此前與本次修改，AGENTS.md原改動保持未提交。詳見[增補報告](transworld-identity/source-extension-2026-11-16/report.md)。零新辨識呼叫，Candidate不變。
+- 2026-11-16（後續增補）：以來源支持的細節補足全部69個原計量區塊下界；C05加入教育答問、娛樂、知識與虛無感、認知戰四份文件，另設知識單元，先核增量配置再寫稿。保存相反條件、原檔破損限制及來源去重；來源帳本和當前計量同步。依使用者最新授權，完成驗證後直接提交推送此前與本次修改，AGENTS.md原改動保持未提交。詳見[增補報告](transworld-identity/history/prior-editions/source-extension-2026-11-16/report.md)。零新辨識呼叫，Candidate不變。
 
-- 2026-11-16（前次本地階段，後續要求已取代）：依四份新語料已核定的逐單元配置，重組／補寫 C02-1、C05、C07-1、C07-2；68個論證單元及C05舊來源承接完成計量與編輯交叉審閱。依後續指示刪除重複總論，低於原參考下界不補字；本輪只保留本地修改，未提交推送。保留原配置、時點、反向條件及來源歸屬，更新目前證據章節落點；C05待核預留未啟用，C02-2與其他runtime保持不變。詳見[實施報告](transworld-identity/allocation-implementation-2026-11-16/report.md)。未執行新人格識別，整體維持Candidate。
+- 2026-11-16（前次本地階段，後續要求已取代）：依四份新語料已核定的逐單元配置，重組／補寫 C02-1、C05、C07-1、C07-2；68個論證單元及C05舊來源承接完成計量與編輯交叉審閱。依後續指示刪除重複總論，低於原參考下界不補字；本輪只保留本地修改，未提交推送。保留原配置、時點、反向條件及來源歸屬，更新目前證據章節落點；C05待核預留未啟用，C02-2與其他runtime保持不變。詳見[實施報告](transworld-identity/history/prior-editions/allocation-implementation-2026-11-16/report.md)。未執行新人格識別，整體維持Candidate。
 
 - 2026-10-31：依 c01–c09 參考模塊重寫導航表的題材與語域提示，補齊空白項；移除提示欄的詞頻統計，改為體裁、行文方式與使用條件。c09 題材概括為「文明傳播、地方自治與民族發明」。
 

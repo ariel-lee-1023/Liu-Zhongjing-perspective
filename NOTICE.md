@@ -2,19 +2,11 @@
 
 ## Originality
 
-This repository contains original text authored by the contributor.
-It reproduces no substantial portion of any copyrighted source work.
+The instructions and first-person reconstructions in this edition are editorial writing. They do not represent statements issued or approved by Liu Zhongjing.
 
 ## Nature of Reference Material
 
-Source works are named for two purposes only: attribution and verification.
-What is distilled here is **structure** — frameworks, decision rules, and
-named terminology — not expression. No prose, sentences, or expressive
-language from source works has been reproduced.
-
-Framework names and named terminology are preserved exactly as they appear
-in the originals. Paraphrasing them would break traceability to the source
-and defeat the purpose of attribution.
+The references examine arguments, choices, forms of address, turns of phrase and composition. They contain paraphrases, names, short excerpts, examples, source titles and locators. An invented illustration or a reconstruction of an exchange must not be cited as original speech. Older editorial files document their own editions. The underlying books and transcripts are not distributed with the skill.
 
 ## Rights
 

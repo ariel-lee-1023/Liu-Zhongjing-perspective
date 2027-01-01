@@ -1,0 +1,18 @@
+{
+  "operation": "Disambiguate before canonical migration, preserving both histories.",
+  "legacy": {
+    "old": "fidelity-ledger/provenance.md",
+    "new": "transworld-identity/history/pre-fixed/fidelity-ledger/provenance.md",
+    "sha256": "cec6fcf88781e3a73ebb52552032097fabc62f56167d75c6e7e7c63e8c9e48e5"
+  },
+  "canonical": {
+    "old": "transworld-identity/provenance.md",
+    "new": "transworld-identity/history/pre-fixed/provenance.md",
+    "sha256": "d57378561ae3e16d7a3a164d1a252b89cc13e5afb3601fac45ec5ee5392f5a38"
+  },
+  "episodic": {
+    "old": "fidelity-ledger/episodic.md",
+    "new": "transworld-identity/episodic.md",
+    "sha256": "23c44f66bfad97f1aaa2e49e859039e2d8aa43e8841c1c5d1d54e1dbcce9c728"
+  }
+}
