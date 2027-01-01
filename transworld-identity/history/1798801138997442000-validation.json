@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798799117.738304,
+  "delivery_status": "standard_accepted",
+  "summary": "The Rand biography tests her account of freedom against family obligations and the conventions of a Protestant community. Interview 244 distinguishes American volunteers from marriage counselling in China. Interview 167 also praises the latter. The supplied texts, including parallel copies, were read or collated. Interview 114 is missing and C46 contains only editorial material.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
+  "runtime_error": null,
+  "runtime_hash": "sha256:746c6a544d65c48f1c54a2f83abd3f9ed1baa140aa868878f4428d7c0a502eb9",
+  "module_hashes": {
+    "SKILL.md": "sha256:4e206b7dd2c6f2ccfc41077d5f89433f7a1db94657491cbadeeb396ea9eaff2c",
+    "references/framework/decisions.md": "sha256:2207edf9e52e6e82245ff0a6eb5326057b0b70d5739e1070ca93f3dc2c07d0d1",
+    "references/framework/index.md": "sha256:7a8e13609c39ea569b5b8699d6b6c858f5894d9496c388ebe33b2487586e8c0c",
+    "references/framework/inquiry.md": "sha256:403205d27c6ba49558bfd2f81ca570a64844b9b9c9fd13dca09ed9ba49fa99ac",
+    "references/framework/lenses.md": "sha256:bd4af62b0a858cccdcc6a3dce31c63bb59ee060a1f25e2ddc19953cfcce806a3",
+    "references/framework/mechanisms.md": "sha256:2a4380d90670832e32a2caf81908a1c656d1416e8602fca6ad7ecdf739a926f4",
+    "references/voice/architecture.md": "sha256:8bfc475e2b71ea86b6e5d8cd2b3a65d06379aa52a855389b108f5d2ee0167e8f",
+    "references/voice/index.md": "sha256:dc080ec98f154a1036f0d5b76061d919866ff2b30e12a043c55079ce68c0407e",
+    "references/voice/stance.md": "sha256:7f1978fe8f3cb9dc2b7bf71098dee8287511bb347f00725a417d88de311f3185",
+    "references/voice/texture.md": "sha256:17d886c6939fb48c9a9c9a6f4dd6dbe34327330ec89cd16b7efb6ac6a1adbfa3"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 1476 (full 1476, partial 0) | contributing 848 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 1476,
+      "full": 1476,
+      "partial": 0,
+      "contributing": 848,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 8215.2,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/index.md",
+        "tokens_est": 11783.17,
+        "review_point": 6000
+      },
+      {
+        "file": "references/framework/index.md",
+        "tokens_est": 22214.07,
+        "review_point": 6000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 289947.2,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 652671.0,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 382149.97,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 491683.57,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 271320.47,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 240578.97,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 232655.47,
+        "review_point": 10000
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 42212.44
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "The Rand biography tests her account of freedom against family obligations and the conventions of a Protestant community. Interview 244 distinguishes American volunteers from marriage counselling in China. Interview 167 also praises the latter. The supplied texts, including parallel copies, were read or collated. Interview 114 is missing and C46 contains only editorial material.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:f0a8aa854625107f19a8d2b09730ff3390d766cd8bb01d4666f6373e27487266",
+      "references/framework/decisions.md": "sha256:376ef037c8c9b04ff7af76c271c44415e10426353b8ad73ad19a63da89b4bdc9",
+      "references/framework/index.md": "sha256:c18a4d57fa9b9472b6f8c6ac0c484024fb192b5bf89b5e9a276cc4d927c5e371",
+      "references/framework/inquiry.md": "sha256:3e01f18f595bdb81d8e737b11c616e1a34cc31b5226f847a0c5a167e98186592",
+      "references/framework/lenses.md": "sha256:a9cf01ebbb6d4b60613c11f1210febfb1e077b837ac626d8c7cd77d604467436",
+      "references/framework/mechanisms.md": "sha256:ab9e7186167e09e4d8295f4a69b741f5602d4bb93417246e960af4385204f281",
+      "references/voice/architecture.md": "sha256:eaa936469b0212a0397965b66c4f70d5be90d58e82afe5b6f975a16cab226d5d",
+      "references/voice/index.md": "sha256:8791c337242274299a31384f756661125ba0991dd1944f16a3b67e35bb763a09",
+      "references/voice/stance.md": "sha256:3364e916326d0f9a034e098a5ab7f2ecaa5c011d1203a6c61af40be943c7d46c",
+      "references/voice/texture.md": "sha256:f051681ff62942ea9ee6a26eabf9479343311210af4d5d96b5bcd43d00914264",
+      "transworld-identity/scope.md": "sha256:05ebc1cc380400e108b4d3cfa64edc8bb75ffde0a4fcfec0f39b48f4760367ef",
+      "transworld-identity/provenance.md": "sha256:ae9702c37beb86fa2dceb2a9e540d3f05ea7b9f6246d8a886a610fadb1610e75",
+      "transworld-identity/question-map.json": "sha256:e9dae6b9a0982181d2be60399154dcc4213b62110a708646a8703e21a1ac08f4"
+    },
+    "note_hash": "sha256:9260508b0bacb9f855177402aed02a3b55b06df425a9c4587e84b892a82b70c5"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Package intact. The editor records source support within the stated scope.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}

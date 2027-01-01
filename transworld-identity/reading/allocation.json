@@ -17633,7 +17633,7 @@
     {
       "key": "11AR.16",
       "heading": "references/framework/decisions.md#蘭德，信裡可以做的事當面能不能做",
-      "han": 204,
+      "han": 203,
       "planned": [
         95,
         238
@@ -60049,15 +60049,30 @@
     {
       "key": "256IX.05",
       "heading": "references/voice/stance.md#我在十八歲一定會很受感動",
-      "han": 139,
+      "han": 244,
       "planned": [
-        95,
-        238
+        150,
+        355
       ],
       "support": [
         [
           "I022",
           "L235–251、279–291"
+        ]
+      ]
+    },
+    {
+      "key": "256IX.05b",
+      "heading": "references/framework/inquiry.md#有困難找教會",
+      "han": 222,
+      "planned": [
+        150,
+        355
+      ],
+      "support": [
+        [
+          "I022",
+          "L235–251、261–273、279–291"
         ]
       ]
     },
@@ -159342,10 +159357,10 @@
     {
       "key": "4001RAND.05",
       "heading": "references/voice/architecture.md#兩個人投胎的運氣",
-      "han": 97,
+      "han": 115,
       "planned": [
-        60,
-        158
+        95,
+        238
       ],
       "support": [
         [
